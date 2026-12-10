@@ -157,9 +157,11 @@ $$
 
 The numerator grows faster than the denominator. The sign of the infinite limit depends on the ratio of the leading coefficients.
 
+### Case 1: Numerator degree is lower than denominator degree
+
 $$
-\boxed{
-\lim_{n\to\infty}\frac{P(n)}{Q(n)}
+\lim_{n\to\infty}\frac{P(n)}{Q(n)}=0
+$$
 =
 \begin{cases}
 +\infty,&a/b>0\\
