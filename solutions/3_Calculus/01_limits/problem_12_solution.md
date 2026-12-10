@@ -1,6 +1,6 @@
-## Exercise 12 – Exponential Limit
+# Exercise 12 – Exponential Limit
 
-### Question
+## Question
 
 Compute the following limit:
 
@@ -8,7 +8,15 @@ $$
 \lim_{x\to0}(1+3x)^{1/x}
 $$
 
-### Solution
+Connect the result with the classical limit from Exercise 5:
+
+$$
+\lim_{t\to0}(1+t)^{1/t}=e
+$$
+
+Show the appropriate substitution and explain how the original expression can be transformed into a power of the classical exponential limit.
+
+## Solution
 
 We are given:
 
@@ -16,7 +24,7 @@ $$
 \lim_{x\to0}(1+3x)^{1/x}
 $$
 
-This limit is related to the classical exponential limit:
+This limit is related to the classical exponential limit studied in Exercise 5:
 
 $$
 \lim_{t\to0}(1+t)^{1/t}=e
@@ -36,40 +44,88 @@ $$
 x=\frac{t}{3}
 $$
 
-As $x\to0$, we also have $t\to0$.
+As x approaches 0, t also approaches 0.
 
 **Step 2: Rewrite the expression.**
 
+Starting with:
+
 $$
 (1+3x)^{1/x}
-=
-(1+t)^{3/t}
 $$
 
-Using exponent properties:
+Using the substitution \(t=3x\):
+
+$$
+=(1+t)^{3/t}
+$$
+
+Using the exponent property:
+
+$$
+a^{3/t}=(a^{1/t})^3
+$$
+
+we obtain:
 
 $$
 =\left((1+t)^{1/t}\right)^3
 $$
 
-**Step 3: Apply the classical limit.**
+Therefore, the original limit becomes:
 
-We know that:
+$$
+\lim_{t\to0}\left((1+t)^{1/t}\right)^3
+$$
+
+**Step 3: Apply the classical limit from Exercise 5.**
+
+From Exercise 5, we know that:
 
 $$
 \lim_{t\to0}(1+t)^{1/t}=e
 $$
 
+Using the limit rule for powers:
+
+$$
+\lim_{t\to0}\left((1+t)^{1/t}\right)^3
+=
+\left(\lim_{t\to0}(1+t)^{1/t}\right)^3
+$$
+
 Therefore:
 
 $$
-\lim_{t\to0}\left((1+t)^{1/t}\right)^3=e^3
+=e^3
 $$
 
-### Final Answer
+**Step 4: Explain the connection with Exercise 5.**
+
+In Exercise 5, we studied the classical limit:
 
 $$
-\boxed{e^3}
+\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n=e
 $$
 
-The result follows directly from the classical exponential limit.
+This result is connected to the exponential limit used here. By setting:
+
+$$
+t=\frac{1}{n}
+$$
+
+we obtain:
+
+$$
+\left(1+\frac{1}{n}\right)^n
+=
+(1+t)^{1/t}
+$$
+
+As n approaches infinity, t approaches zero. Thus, the classical limit from Exercise 5 corresponds to the exponential limit:
+
+$$
+\lim_{t\to0}(1+t)^{1/t}=e
+$$
+
+In this exercise, the substitution \(t=3x\) allows us to use the same classical limit, but the exponent introduces a third power. That is why the result is
