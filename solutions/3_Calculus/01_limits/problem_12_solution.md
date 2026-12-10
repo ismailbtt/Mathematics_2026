@@ -54,7 +54,7 @@ $$
 (1+3x)^{1/x}
 $$
 
-Using the substitution \(t=3x\):
+Using the substitution t = 3x:
 
 $$
 =(1+t)^{3/t}
@@ -63,7 +63,7 @@ $$
 Using the exponent property:
 
 $$
-a^{3/t}=(a^{1/t})^3
+a^{3/t}=\left(a^{1/t}\right)^3
 $$
 
 we obtain:
@@ -117,18 +117,16 @@ $$
 we obtain:
 
 $$
-\left(1+\frac{1}{n}\right)^n
-=
-(1+t)^{1/t}
+\left(1+\frac{1}{n}\right)^n=(1+t)^{1/t}
 $$
 
-As n approaches infinity, t approaches zero. Thus, the classical limit from Exercise 5 corresponds to the exponential limit:
+As n approaches infinity, t approaches zero. Thus, the classical limit from Exercise 5 corresponds to:
 
 $$
 \lim_{t\to0}(1+t)^{1/t}=e
 $$
 
-In this exercise, the substitution \(t=3x\) allows us to use the same classical limit, but the exponent introduces a third power. That is why the result is \(e^3\) instead of e.
+In this exercise, the substitution t = 3x allows us to use the same classical limit, but the exponent introduces a third power. That is why the result is e³ instead of e.
 
 ### Final Answer
 
@@ -138,4 +136,4 @@ $$
 
 **Conclusion:**
 
-The result follows from the classical exponential limit in Exercise 5. The substitution \(t=3x\) transforms the original expression into the third power of the classical limit, giving \(e^3\).
+The result follows from the classical exponential limit in Exercise 5. The substitution t = 3x transforms the original expression into the third power of the classical limit, giving e³.
