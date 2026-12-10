@@ -4,347 +4,347 @@
 
 Compare
 
-$$
+\[
 z=x^2+y^2
-$$
+\]
 
 and
 
-$$
+\[
 z=x^2-y^2
-$$
+\]
 
 For each surface, describe the cross-sections \(x=0\), \(y=0\), and \(z=c\), then make a qualitative sketch.
 
 ## Solution
 
-### Part A. First Surface
+### Part A. First Surface: \(z=x^2+y^2\)
 
 Given:
 
-$$
+\[
 z=x^2+y^2
-$$
+\]
 
-This equation describes a surface whose height depends on the sum of two squared variables.
+This equation describes an upward-opening circular paraboloid.
 
 ### Step 1. Cross-Section at \(x=0\)
 
-Substitute:
+Substitute \(x=0\) into the equation:
 
-$$
-x=0
-$$
-
-Into the equation:
-
-$$
+\[
 z=0^2+y^2
-$$
+\]
 
-Simplify:
+Therefore:
 
-$$
+\[
 \boxed{z=y^2}
-$$
+\]
 
-This is an upward-opening parabola in the yz-plane.
+This is an upward-opening parabola in the \(yz\)-plane.
 
 ### Step 2. Cross-Section at \(y=0\)
 
-Substitute:
+Substitute \(y=0\):
 
-$$
-y=0
-$$
+\[
+z=x^2-0^2
+\]
 
-We obtain:
+Therefore:
 
-$$
-z=x^2+0^2
-$$
-
-Simplify:
-
-$$
+\[
 \boxed{z=x^2}
-$$
+\]
 
-This is an upward-opening parabola in the xz-plane.
+This is an upward-opening parabola in the \(xz\)-plane.
 
 ### Step 3. Cross-Section at \(z=c\)
 
-Substitute:
+Substitute \(z=c\):
 
-$$
-z=c
-$$
-
-Into the original equation:
-
-$$
+\[
 c=x^2+y^2
-$$
+\]
 
-Rearrange:
+Therefore:
 
-$$
+\[
 \boxed{x^2+y^2=c}
-$$
+\]
 
-Now consider three cases.
+Consider three cases.
 
 **Case 1: \(c>0\)**
 
-The equation represents a circle with radius:
+The equation represents a circle centered at the origin with radius:
 
-$$
-\boxed{r=\sqrt c}
-$$
+\[
+\boxed{r=\sqrt{c}}
+\]
 
 **Case 2: \(c=0\)**
 
-The equation becomes:
-
-$$
+\[
 x^2+y^2=0
-$$
+\]
 
-The only solution is:
+Since both squares must be zero:
 
-$$
+\[
 x=0,\qquad y=0
-$$
+\]
 
-Therefore, the cross-section is a single point at the origin.
+The cross-section is a single point at the origin.
 
 **Case 3: \(c<0\)**
 
-Since the sum of two squares cannot be negative, there are no real solutions.
+The sum of two squares cannot be negative. Therefore, there are no real points in this cross-section.
 
 ### Step 4. Describe the First Surface
 
-Both vertical cross-sections are upward-opening parabolas.
+- Both vertical cross-sections are upward-opening parabolas.
+- Horizontal cross-sections are circles.
+- The radius of the circles increases as \(c\) increases.
+- The surface has its minimum point at \((0,0,0)\).
+- The surface opens upward in every horizontal direction.
 
-The horizontal cross-sections are circles that become larger as \(z\) increases.
+Therefore, the first surface is an **elliptic paraboloid**, specifically a circular paraboloid.
 
-The surface has its lowest point at the origin and opens upward.
-
----
-
-### Part B. Second Surface
+### Part B. Second Surface: \(z=x^2-y^2\)
 
 Given:
 
-$$
+\[
 z=x^2-y^2
-$$
+\]
 
-This equation describes a surface that curves in different directions depending on the variable.
+This equation describes a hyperbolic paraboloid, commonly called a saddle surface.
 
 ### Step 1. Cross-Section at \(x=0\)
 
-Substitute:
+Substitute \(x=0\):
 
-$$
-x=0
-$$
-
-Into the equation:
-
-$$
+\[
 z=0^2-y^2
-$$
+\]
 
-Simplify:
+Therefore:
 
-$$
+\[
 \boxed{z=-y^2}
-$$
+\]
 
-This is a downward-opening parabola in the yz-plane.
+This is a downward-opening parabola in the \(yz\)-plane.
 
 The negative sign indicates that the parabola opens downward.
 
 ### Step 2. Cross-Section at \(y=0\)
 
-Substitute:
+Substitute \(y=0\):
 
-$$
-y=0
-$$
-
-We obtain:
-
-$$
+\[
 z=x^2-0^2
-$$
+\]
 
-Simplify:
+Therefore:
 
-$$
+\[
 \boxed{z=x^2}
-$$
+\]
 
-This is an upward-opening parabola in the xz-plane.
+This is an upward-opening parabola in the \(xz\)-plane.
 
 ### Step 3. Cross-Section at \(z=c\)
 
-Substitute:
+Substitute \(z=c\):
 
-$$
-z=c
-$$
-
-Into the original equation:
-
-$$
+\[
 c=x^2-y^2
-$$
+\]
 
-Rearrange:
+Therefore:
 
-$$
+\[
 \boxed{x^2-y^2=c}
-$$
+\]
 
-Now consider three cases.
+Consider three cases.
 
 **Case 1: \(c>0\)**
 
-The equation represents a hyperbola opening along the x-axis.
+The equation represents a hyperbola opening along the positive and negative \(x\)-directions.
+
+Its standard form is:
+
+\[
+\frac{x^2}{c}-\frac{y^2}{c}=1
+\]
 
 **Case 2: \(c<0\)**
 
-Rewrite the equation:
+Rearrange the equation:
 
-$$
+\[
 y^2-x^2=-c
-$$
+\]
 
-Since \(-c\) is positive, the hyperbola opens along the y-axis.
+Since \(-c>0\), the equation represents a hyperbola opening along the positive and negative \(y\)-directions.
+
+Its standard form is:
+
+\[
+\frac{y^2}{-c}-\frac{x^2}{-c}=1
+\]
 
 **Case 3: \(c=0\)**
 
 The equation becomes:
 
-$$
+\[
 x^2-y^2=0
-$$
+\]
 
-Factor the expression:
+Factor:
 
-$$
+\[
 (x-y)(x+y)=0
-$$
+\]
 
 Therefore:
 
-$$
+\[
 \boxed{y=x}
-$$
+\]
 
-or:
+or
 
-$$
+\[
 \boxed{y=-x}
-$$
+\]
 
-The cross-section consists of two intersecting lines.
+The cross-section consists of two intersecting straight lines.
 
 ### Step 4. Describe the Second Surface
 
-The vertical cross-section at \(x=0\) is a downward-opening parabola.
+- The cross-section at \(x=0\) is a downward-opening parabola.
+- The cross-section at \(y=0\) is an upward-opening parabola.
+- Horizontal cross-sections are hyperbolas when \(c\neq0\).
+- At \(c=0\), the cross-section consists of two intersecting lines.
+- The surface curves upward along the \(x\)-direction and downward along the \(y\)-direction.
 
-The vertical cross-section at \(y=0\) is an upward-opening parabola.
-
-The horizontal cross-sections are hyperbolas when \(c\neq0\).
-
-At \(c=0\), the cross-section consists of two intersecting lines.
-
-The surface curves upward along the x-direction and downward along the y-direction.
+Therefore, the second surface is a **hyperbolic paraboloid**, also known as a saddle surface.
 
 ### Step 5. Compare the Two Surfaces
 
 | Feature | First Surface | Second Surface |
 |---|---|---|
 | Equation | \(z=x^2+y^2\) | \(z=x^2-y^2\) |
-| Cross-section \(x=0\) | Upward parabola | Downward parabola |
-| Cross-section \(y=0\) | Upward parabola | Upward parabola |
-| Cross-section \(z=c>0\) | Circle | Hyperbola |
-| Cross-section \(z=c<0\) | No real points | Hyperbola |
+| Cross-section \(x=0\) | \(z=y^2\), upward parabola | \(z=-y^2\), downward parabola |
+| Cross-section \(y=0\) | \(z=x^2\), upward parabola | \(z=x^2\), upward parabola |
+| Cross-section \(z=c>0\) | Circle | Hyperbola opening along \(x\) |
+| Cross-section \(z=c<0\) | No real points | Hyperbola opening along \(y\) |
 | Cross-section \(z=0\) | Single point | Two intersecting lines |
+| Surface type | Circular paraboloid | Hyperbolic paraboloid |
 
-### Step 6. Describe the Sketches
+### Step 6. Qualitative Sketches
 
-**First Surface:**
+**A. First Surface: Upward-Opening Bowl**
 
-The first surface has a minimum point at:
+Equation:
 
-$$
-(0,0,0)
-$$
+\[
+z=x^2+y^2
+\]
 
-It rises in every horizontal direction.
+The surface has its lowest point at the origin and rises in every horizontal direction.
 
-Its horizontal cross-sections are circles, and its vertical cross-sections are upward-opening parabolas.
+```text
+                    z
+                    ^
+                    |
+               .---------.
+            .-'           '-.
+          .'                 '.
+         /                     \
+        /                       \
+       /                         \
+      /                           \
+     /                             \
+    /                               \
+   /                                 \
+  /                                   \
+  \                                   /
+   \                                 /
+    \                               /
+     '----------- O --------------'
+                  |
+                  +------------------> x
+                 /
+                /
+               y
+```
 
-Therefore, the sketch should show a bowl-shaped surface opening upward.
+This sketch represents a bowl-shaped surface that opens upward.
 
-**Second Surface:**
+**B. Second Surface: Saddle**
 
-The second surface passes through the origin.
+Equation:
 
-It curves upward along the x-axis and downward along the y-axis.
+\[
+z=x^2-y^2
+\]
 
-The vertical cross-sections have opposite opening directions.
+The surface curves upward along the \(x\)-direction and downward along the \(y\)-direction.
 
-Therefore, the sketch should show a saddle-shaped surface.
+```text
+                     z
+                     ^
+                     |
+          \          |          /
+           \         |         /
+            \        |        /
+             \       |       /
+              \      |      /
+               \     |     /
+                \    |    /
+                 \   |   /
+                  \  |  /
+                   \ | /
+                    \|/
+                     O
+                    /|\
+                   / | \
+                  /  |  \
+                 /   |   \
+                /    |    \
+               /     |     \
+              /      |      \
+             /       |       \
+            /        |        \
+           /         |         \
+          y           |           x
+```
 
-## Final Answer
+This sketch represents a saddle-shaped surface. It rises in the \(x\)-direction and falls in the \(y\)-direction.
 
-The first surface is:
+### Final Answer
 
-$$
+The first surface,
+
+\[
 \boxed{z=x^2+y^2}
-$$
+\]
 
-Its cross-sections are:
+is an upward-opening circular paraboloid. Its vertical cross-sections are upward-opening parabolas, and its horizontal cross-sections are circles for \(c>0\).
 
-$$
-x=0\Rightarrow z=y^2
-$$
+The second surface,
 
-$$
-y=0\Rightarrow z=x^2
-$$
-
-$$
-z=c\Rightarrow x^2+y^2=c
-$$
-
-It has circular horizontal cross-sections and upward-opening parabolic vertical cross-sections.
-
-The second surface is:
-
-$$
+\[
 \boxed{z=x^2-y^2}
-$$
+\]
 
-Its cross-sections are:
+is a hyperbolic paraboloid. Its vertical cross-sections are parabolas opening in opposite directions, while its horizontal cross-sections are hyperbolas for \(c\neq0\) and two intersecting lines for \(c=0\).
 
-$$
-x=0\Rightarrow z=-y^2
-$$
-
-$$
-y=0\Rightarrow z=x^2
-$$
-
-$$
-z=c\Rightarrow x^2-y^2=c
-$$
-
-It has hyperbolic horizontal cross-sections and parabolic vertical cross-sections.
-
-The main difference is that the first surface curves upward in every horizontal direction, while the second surface curves upward along the x-axis and downward along the y-axis.
+The main difference is that the first surface curves upward in every horizontal direction, whereas the second surface curves upward along the \(x\)-direction and downward along the \(y\)-direction.
