@@ -60,6 +60,24 @@ $$
 
 The equation represents a circle because both squared variables have positive coefficients equal to 1.
 
+**Sketch:**
+
+```text
+                  y
+                  ^
+                  |
+              . (0,3) .
+           .             .
+         .                 .
+(-3,0) *--------+--------* (3,0) ---> x
+         .       |         .
+           .     |       .
+              . (0,-3) .
+                  |
+```
+
+The sketch shows a circle centered at the origin with radius 3.
+
 ### 2. Second Equation – Ellipse
 
 Given:
@@ -97,6 +115,23 @@ Since 4 is greater than 3, the ellipse is stretched more along the x-axis.
 
 We recognize an ellipse because both squared variables have positive coefficients, but their denominators are different.
 
+**Sketch:**
+
+```text
+                    y
+                    ^
+                . (0,3) .
+             .             .
+          .                   .
+(-4,0) *---------+-----------* (4,0) ---> x
+          .       |           .
+             .    |        .
+                . (0,-3) .
+                    |
+```
+
+The sketch shows an ellipse that is wider horizontally than vertically.
+
 ### 3. Third Equation – Parabola
 
 Given:
@@ -131,6 +166,27 @@ $$
 - Opening direction: Positive x-direction
 
 The parabola opens to the right because the coefficient of x is positive.
+
+**Sketch:**
+
+```text
+                     y
+                     ^
+                     |
+                     |              .
+                     |          .
+                     |      .
+                     |   .
+---------------------V----------------------> x
+                   (0,0)   (2,0)
+                     |   .
+                     |      .
+                     |          .
+                     |              .
+                     |
+```
+
+The vertex is at the origin, and the parabola opens toward the positive x-direction. It is symmetric about the x-axis.
 
 ### 4. Fourth Equation – Hyperbola
 
@@ -177,30 +233,4 @@ $$
 y=\pm\frac{2}{3}x
 $$
 
-Therefore, the asymptotes are:
-
-$$
-y=\frac{2}{3}x
-$$
-
-$$
-y=-\frac{2}{3}x
-$$
-
-We recognize a hyperbola because one squared term is positive and the other is negative.
-
-## Final Answer
-
-| Equation | Curve | Important Features |
-|---|---|---|
-| \(x^2+y^2=9\) | Circle | Center (0,0), radius 3 |
-| \(\frac{x^2}{16}+\frac{y^2}{9}=1\) | Ellipse | Semiaxes 4 and 3 |
-| \(y^2=8x\) | Parabola | Vertex (0,0), opens right |
-| \(\frac{x^2}{9}-\frac{y^2}{4}=1\) | Hyperbola | Vertices (±3,0) |
-
-The type of curve can be recognized by examining the squared terms and their signs:
-
-- Circle: Two positive squared terms with equal coefficients.
-- Ellipse: Two positive squared terms with different coefficients.
-- Parabola: Only one variable is squared.
-- Hyperbola: Two squared terms with opposite signs.
+Therefore
