@@ -178,4 +178,59 @@ $$
                  (0,3) *
                     .-'''-.
                  .-'       '-.
-              .-'             '-
+              .-'             '-.
+             /                   \
+            /                     \
+(-5,0) *---/----------+------------\---* (5,0) ---> x
+            \         |            /
+             \        |           /
+              '-.     |        .-'
+                 '-.  |    .-'
+                    '-*-'
+                 (0,-3)
+                       |
+```
+
+The sketch shows a horizontally stretched ellipse centered at the origin.
+
+The horizontal vertices are at (-5,0) and (5,0), while the vertical vertices are at (0,3) and (0,-3).
+
+The horizontal semiaxis is longer than the vertical semiaxis.
+
+## Final Answer
+
+The given equation is:
+
+$$
+\boxed{\frac{x^2}{25}+\frac{y^2}{9}=1}
+$$
+
+The semiaxis lengths are:
+
+$$
+\boxed{a=5,\qquad b=3}
+$$
+
+The x-axis intercepts are:
+
+$$
+\boxed{(5,0),\quad(-5,0)}
+$$
+
+The y-axis intercepts are:
+
+$$
+\boxed{(0,3),\quad(0,-3)}
+$$
+
+The center is:
+
+$$
+\boxed{C=(0,0)}
+$$
+
+The total horizontal width is 10, and the total vertical height is 6.
+
+Therefore, the ellipse is stretched more along the x-axis because its horizontal semiaxis is longer than its vertical semiaxis.
+
+The equation confirms this because the denominator under $x^2$ is 25, which is greater than the denominator under $y^2$, which is 9.
