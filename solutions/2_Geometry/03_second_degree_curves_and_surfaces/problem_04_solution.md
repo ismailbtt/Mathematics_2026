@@ -35,7 +35,7 @@ $$
 Divide both sides by 4:
 
 $$
-p=3
+p=\frac{12}{4}=3
 $$
 
 ### Step 2. Identify the Vertex
@@ -71,6 +71,8 @@ The coefficient of \(x\) is positive:
 $$
 y^2=12x
 $$
+
+Since \(y^2\) is always non-negative, \(x\) must also be non-negative.
 
 Therefore, the parabola opens in the positive x-direction.
 
@@ -131,10 +133,16 @@ $$
 Taking the square root:
 
 $$
-y=\pm6
+y=\pm\sqrt{36}
 $$
 
-Therefore, the two points are:
+Therefore:
+
+$$
+y=6\quad\text{or}\quad y=-6
+$$
+
+The two points are:
 
 $$
 \boxed{P_1=(3,6)}
@@ -144,21 +152,70 @@ $$
 \boxed{P_2=(3,-6)}
 $$
 
-### Step 7. Describe the Sketch
+We can verify both points:
 
-The parabola begins at the vertex:
+For \(P_1=(3,6)\):
 
 $$
-V=(0,0)
+6^2=12(3)
 $$
 
-It opens to the right and is symmetric about the x-axis.
+$$
+36=36
+$$
 
-The points \((3,6)\) and \((3,-6)\) lie on opposite sides of the x-axis at the same distance.
+For \(P_2=(3,-6)\):
 
-The focus is located at \((3,0)\), and the directrix is the vertical line \(x=-3\).
+$$
+(-6)^2=12(3)
+$$
 
-The sketch should show a right-opening parabola passing through the two calculated points.
+$$
+36=36
+$$
+
+Both points satisfy the equation.
+
+### Step 7. Sketch the Parabola
+
+The parabola has the following important elements:
+
+- Vertex: \((0,0)\)
+- Focus: \((3,0)\)
+- Directrix: \(x=-3\)
+- Axis of symmetry: \(y=0\)
+- Points: \((3,6)\) and \((3,-6)\)
+
+**Sketch:**
+
+```text
+                       y
+                       ^
+                       |
+                       |                  *
+                       |              .   P1(3,6)
+                       |          .   
+                       |      .
+                       |   .
+                       | .
+   Directrix            V       F
+      x=-3              |       |
+        |               |       |
+--------|---------------+-------+------------> x
+        |             (0,0)    (3,0)
+        |               |       |
+                       | .
+                       |   .
+                       |      .
+                       |          .
+                       |              .   P2(3,-6)
+                       |                  *
+                       |
+```
+
+The parabola starts at the vertex and opens to the right. Its two branches are symmetric about the x-axis.
+
+The focus lies inside the parabola, while the directrix is a vertical line located to the left of the vertex.
 
 ## Final Answer
 
@@ -170,11 +227,11 @@ $$
 
 The important features are:
 
-- Vertex: \((0,0)\)
-- Axis of symmetry: x-axis
+- Vertex: \(\boxed{(0,0)}\)
+- Axis of symmetry: \(\boxed{y=0}\)
 - Opening direction: Right
-- Focus: \((3,0)\)
-- Directrix: \(x=-3\)
+- Focus: \(\boxed{(3,0)}\)
+- Directrix: \(\boxed{x=-3}\)
 
 The points for \(x=3\) are:
 
@@ -182,4 +239,6 @@ $$
 \boxed{(3,6),\quad(3,-6)}
 $$
 
-The parabola opens to the right because the coefficient of \(x\) is positive.
+Both points satisfy the original equation.
+
+The parabola opens to the right because the coefficient of \(x\) is positive. Its shape is symmetric with respect to the x-axis.
