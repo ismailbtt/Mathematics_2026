@@ -1,4 +1,3 @@
-
 # Exercise 3. Ellipse
 
 ## Question
@@ -40,7 +39,11 @@ $$
 Taking the square roots:
 
 $$
-a=5,\qquad b=3
+a=\sqrt{25}=5
+$$
+
+$$
+b=\sqrt{9}=3
 $$
 
 Therefore, the semiaxis lengths are:
@@ -142,9 +145,9 @@ the horizontal semiaxis is longer than the vertical semiaxis.
 
 Therefore, the ellipse is stretched more along the x-axis.
 
-This is visible in the equation because the denominator under \(x^2\) is larger than the denominator under \(y^2\).
+This is visible in the equation because the denominator under $x^2$ is larger than the denominator under $y^2$.
 
-### Step 5. Describe the Sketch
+### Step 5. Sketch the Ellipse
 
 The ellipse is centered at the origin.
 
@@ -166,38 +169,13 @@ $$
 2b=2(3)=6
 $$
 
-The sketch should show a horizontally stretched ellipse centered at the origin.
+**Actual sketch of the ellipse:**
 
-## Final Answer
-
-The given equation is:
-
-$$
-\boxed{\frac{x^2}{25}+\frac{y^2}{9}=1}
-$$
-
-The semiaxis lengths are:
-
-$$
-\boxed{a=5,\qquad b=3}
-$$
-
-The x-axis intercepts are:
-
-$$
-\boxed{(5,0),\quad(-5,0)}
-$$
-
-The y-axis intercepts are:
-
-$$
-\boxed{(0,3),\quad(0,-3)}
-$$
-
-The center is:
-
-$$
-\boxed{C=(0,0)}
-$$
-
-The ellipse is stretched more along the x-axis because its horizontal semiaxis is longer than its vertical semiaxis.
+```text
+                       y
+                       ^
+                       |
+                 (0,3) *
+                    .-'''-.
+                 .-'       '-.
+              .-'             '-
