@@ -1,6 +1,6 @@
-## Exercise 5 – The Classical Limit and the Number e
+# Exercise 5 – The Classical Limit and the Number e
 
-### Question
+## Question
 
 Compute the following limit:
 
@@ -8,9 +8,9 @@ $$
 \lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n
 $$
 
-Calculate several values of the sequence numerically and explain why numerical evidence alone is not a mathematical proof.
+Calculate several values of the sequence numerically for increasing values of n. Compare these computed terms with the analytical limit e. Explain what the numerical values suggest about the behavior of the sequence and why numerical evidence alone is not a mathematical proof of convergence.
 
-### Solution
+## Solution
 
 We are given:
 
@@ -18,17 +18,17 @@ $$
 a_n=\left(1+\frac{1}{n}\right)^n
 $$
 
-This is a classical limit in mathematics. It is closely related to the mathematical constant $e$.
+This is a classical limit in mathematics. It is closely related to the mathematical constant e.
 
 **Step 1: Calculate the first values of the sequence.**
 
-For $n=1$:
+For n = 1:
 
 $$
 a_1=\left(1+\frac{1}{1}\right)^1=2
 $$
 
-For $n=2$:
+For n = 2:
 
 $$
 a_2=\left(1+\frac{1}{2}\right)^2
@@ -38,7 +38,7 @@ $$
 a_2=1.5^2=2.25
 $$
 
-For $n=5$:
+For n = 5:
 
 $$
 a_5=\left(1+\frac{1}{5}\right)^5
@@ -48,7 +48,7 @@ $$
 a_5=1.2^5=2.48832
 $$
 
-For $n=10$:
+For n = 10:
 
 $$
 a_{10}=\left(1+\frac{1}{10}\right)^{10}
@@ -60,7 +60,7 @@ $$
 
 **Step 2: Calculate larger values.**
 
-| $n$ | $a_n=(1+1/n)^n$ |
+| n | Sequence value |
 |---:|---:|
 | 1 | 2.000000 |
 | 2 | 2.250000 |
@@ -71,20 +71,29 @@ $$
 | 100 | 2.704814 |
 | 1000 | 2.716924 |
 
-We can observe that the values gradually approach approximately 2.71828.
+**Step 3: Compare the numerical values with the analytical limit.**
 
-**Step 3: Identify the classical limit.**
-
-The number $e$ is defined by the following limit:
-
-$$
-e=\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n
-$$
-
-Its approximate value is:
+The analytical limit is the mathematical constant:
 
 $$
 e\approx2.718281828
+$$
+
+Comparing the calculated terms with e:
+
+- For n = 1, the value is 2.000000, which is relatively far from e.
+- For n = 10, the value increases to approximately 2.593742.
+- For n = 100, the value is approximately 2.704814, which is closer to e.
+- For n = 1000, the value is approximately 2.716924, which is even closer to e.
+
+The numerical values show that as n increases, the sequence approaches the value of e.
+
+**Step 4: Identify the classical limit.**
+
+The number e is defined by the following limit:
+
+$$
+e=\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n
 $$
 
 Therefore:
@@ -93,32 +102,30 @@ $$
 \lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n=e
 $$
 
-**Step 4: Explain why numerical evidence is not a proof.**
+**Step 5: Explain why numerical evidence is not a mathematical proof.**
 
-Calculating several terms helps us understand the behavior of a sequence.
+Calculating several terms helps us understand the behavior of a sequence and suggests that it approaches e.
 
-However, numerical calculations alone cannot prove that a sequence converges to a particular value.
-
-For example:
+However, numerical calculations alone cannot prove convergence because:
 
 - We can calculate only a finite number of terms.
-- The values may appear to approach a number but behave differently for larger values of $n$.
-- A mathematical limit requires showing what happens as $n$ approaches infinity, not just observing a few terms.
+- Values may appear to approach a particular number but behave differently for much larger values of n.
+- A mathematical limit requires establishing what happens as n approaches infinity, not simply observing a few numerical results.
 
-The classical limit theorem establishes the result rigorously.
+The analytical definition of the classical limit establishes rigorously that the sequence converges to e.
 
 ### Final Answer
 
 $$
-\boxed{\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n=e}
+\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n=e
 $$
 
 Where:
 
 $$
-\boxed{e\approx2.718281828}
+e\approx2.718281828
 $$
 
 **Conclusion:**
 
-Numerical calculations suggest that the sequence approaches $e$, but the mathematical definition and proof of the classical limit establish the result.
+The numerical calculations show that the sequence gets closer to e as n increases. However, these calculations provide evidence rather than proof. The classical limit establishes mathematically that the sequence converges to e.
