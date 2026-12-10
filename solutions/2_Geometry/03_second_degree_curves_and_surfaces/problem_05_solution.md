@@ -29,11 +29,7 @@ $$
 we obtain:
 
 $$
-a^2=16
-$$
-
-$$
-b^2=9
+a^2=16,\qquad b^2=9
 $$
 
 Taking the square roots:
@@ -142,51 +138,93 @@ $$
 \boxed{y=\frac{3}{4}x}
 $$
 
-and:
+and
 
 $$
 \boxed{y=-\frac{3}{4}x}
 $$
 
-### Step 5. Explain the Role of Asymptotes
+### Step 5. Explain Why the Asymptotes Describe the Curve
 
-A hyperbola consists of two separate branches.
-
-The branches begin at the vertices:
+Starting from the original equation:
 
 $$
-(4,0),\qquad(-4,0)
+\frac{x^2}{16}-\frac{y^2}{9}=1
 $$
 
-As the branches move farther away from the center, they approach the asymptotes.
-
-The asymptotes describe the general direction of the branches.
-
-Although the curves get closer to the asymptotes, they never intersect them.
-
-This makes the asymptotes useful for understanding the shape and behavior of the hyperbola far from its center.
-
-### Step 6. Describe the Sketch
-
-The hyperbola is centered at the origin.
-
-Its vertices are located at:
+Rearrange:
 
 $$
-(4,0),\qquad(-4,0)
+\frac{y^2}{9}=\frac{x^2}{16}-1
 $$
 
-It opens to the left and right.
-
-The two asymptotes pass through the origin and have slopes:
+Multiply by 9:
 
 $$
-\frac{3}{4}\qquad\text{and}\qquad-\frac{3}{4}
+y^2=\frac{9x^2}{16}-9
 $$
 
-The two branches approach these diagonal lines as they extend outward.
+Taking the square root:
 
-The sketch should show two separate branches, one opening to the right and the other opening to the left.
+$$
+y=\pm\frac{3}{4}\sqrt{x^2-16}
+$$
+
+For large positive or negative values of \(x\), the constant 16 becomes relatively small compared with \(x^2\).
+
+Therefore, the branches behave approximately like:
+
+$$
+y\approx\pm\frac{3}{4}|x|
+$$
+
+This explains why the branches approach the two asymptotes:
+
+$$
+y=\frac{3}{4}x
+$$
+
+and
+
+$$
+y=-\frac{3}{4}x
+$$
+
+The asymptotes describe the direction of the hyperbola far from its center. The branches approach these lines but never intersect them.
+
+### Step 6. Sketch the Hyperbola
+
+The hyperbola has:
+
+- Center: \((0,0)\)
+- Right vertex: \((4,0)\)
+- Left vertex: \((-4,0)\)
+- Two asymptotes passing through the origin
+- Slopes: \(\frac{3}{4}\) and \(-\frac{3}{4}\)
+
+**Sketch:**
+
+```text
+                       y
+                       ^
+          \            |            /
+           \           |           /
+            \          |          /
+             \         |         /
+              \        |        /
+          .----\       |       /----.
+       .-'      \      |      /      '-.
+(-4,0)*           \    |    /           *(4,0) ---> x
+       '-.         \   |   /         .-'
+          '----.    \  |  /    .----'
+                 \   \ | /   /
+                  \   \|/   /
+-------------------\--+--/----------------
+                    / | \
+                   /  |  \
+```
+
+The two branches open in opposite horizontal directions. The diagonal lines represent the asymptotes, which guide the direction of the branches.
 
 ## Final Answer
 
@@ -198,10 +236,10 @@ $$
 
 The important features are:
 
-- Center: \((0,0)\)
-- Horizontal parameter: \(a=4\)
-- Vertical parameter: \(b=3\)
-- x-axis intercepts: \((4,0)\) and \((-4,0)\)
+- Center: \(\boxed{(0,0)}\)
+- Horizontal parameter: \(\boxed{a=4}\)
+- Vertical parameter: \(\boxed{b=3}\)
+- x-axis intercepts: \(\boxed{(4,0),\ (-4,0)}\)
 - y-axis intercepts: No real intersections
 
 The asymptotes are:
@@ -214,4 +252,4 @@ $$
 \boxed{y=-\frac{3}{4}x}
 $$
 
-The hyperbola opens to the left and right, and its branches approach the asymptotes as they move farther away from the center.
+The hyperbola opens to the left and right. Its branches approach the asymptotes as they move farther away from the center because the constant term becomes negligible compared with the squared variable terms.
