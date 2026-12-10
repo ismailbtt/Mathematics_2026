@@ -128,4 +128,14 @@ $$
 \lim_{t\to0}(1+t)^{1/t}=e
 $$
 
-In this exercise, the substitution \(t=3x\) allows us to use the same classical limit, but the exponent introduces a third power. That is why the result is
+In this exercise, the substitution \(t=3x\) allows us to use the same classical limit, but the exponent introduces a third power. That is why the result is \(e^3\) instead of e.
+
+### Final Answer
+
+$$
+\boxed{e^3}
+$$
+
+**Conclusion:**
+
+The result follows from the classical exponential limit in Exercise 5. The substitution \(t=3x\) transforms the original expression into the third power of the classical limit, giving \(e^3\).
