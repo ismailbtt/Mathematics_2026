@@ -1,6 +1,6 @@
-## Exercise 3 – Using the Conjugate
+# Exercise 3. A Square Root and Removing an Indeterminate Form
 
-### Question
+## Question
 
 Compute the following limit:
 
@@ -8,9 +8,13 @@ $$
 \lim_{n\to\infty}\left(\sqrt{n^2+5n}-n\right)
 $$
 
-Use the conjugate expression to simplify the expression before taking the limit.
+Use the conjugate expression to simplify the expression and remove the indeterminate form.
 
-### Solution
+Explain why multiplying by the conjugate works, how it eliminates the difference between two large expressions, and why this transformation makes it possible to calculate the limit.
+
+## Solution
+
+### Step 1. Identify the Indeterminate Form
 
 We are given:
 
@@ -18,25 +22,35 @@ $$
 \lim_{n\to\infty}\left(\sqrt{n^2+5n}-n\right)
 $$
 
-Direct substitution is not useful because both terms become arbitrarily large.
-
-We can simplify the expression by multiplying by its conjugate.
-
-**Step 1: Identify the conjugate.**
-
-The original expression is:
+As n approaches infinity:
 
 $$
-\sqrt{n^2+5n}-n
+\sqrt{n^2+5n}\to\infty
 $$
 
-Its conjugate is:
+and:
+
+$$
+n\to\infty
+$$
+
+Therefore, the expression has the indeterminate form:
+
+$$
+\infty-\infty
+$$
+
+Direct substitution does not allow us to determine the limit.
+
+### Step 2. Multiply by the Conjugate
+
+The conjugate of the expression is:
 
 $$
 \sqrt{n^2+5n}+n
 $$
 
-**Step 2: Multiply by the conjugate.**
+Multiply the original expression by this conjugate divided by itself:
 
 $$
 =\lim_{n\to\infty}
@@ -45,60 +59,50 @@ $$
 {\sqrt{n^2+5n}+n}
 $$
 
-**Step 3: Apply the difference of squares identity.**
+### Step 3. Apply the Difference of Squares Identity
 
-Recall:
+Recall the identity:
 
 $$
 (a-b)(a+b)=a^2-b^2
+$$
+
+Using this identity:
+
+$$
+=\lim_{n\to\infty}
+\frac{(\sqrt{n^2+5n})^2-n^2}
+{\sqrt{n^2+5n}+n}
+$$
+
+Simplify the numerator:
+
+$$
+=\lim_{n\to\infty}
+\frac{n^2+5n-n^2}
+{\sqrt{n^2+5n}+n}
 $$
 
 Therefore:
 
 $$
 =\lim_{n\to\infty}
-\frac{(n^2+5n)-n^2}
-{\sqrt{n^2+5n}+n}
-$$
-
-Simplifying the numerator:
-
-$$
-=\lim_{n\to\infty}
 \frac{5n}{\sqrt{n^2+5n}+n}
 $$
 
-**Step 4: Factor $n^2$ inside the square root.**
+### Step 4. Divide by n
 
-$$
-\sqrt{n^2+5n}
-=
-\sqrt{n^2\left(1+\frac{5}{n}\right)}
-$$
-
-Since $n$ approaches positive infinity:
-
-$$
-=n\sqrt{1+\frac{5}{n}}
-$$
-
-Substitute this into the expression:
+Divide both the numerator and denominator by n:
 
 $$
 =\lim_{n\to\infty}
-\frac{5n}{n\sqrt{1+\frac{5}{n}}+n}
+\frac{5}
+{\sqrt{1+\frac{5}{n}}+1}
 $$
 
-**Step 5: Cancel the common factor $n$.**
+### Step 5. Calculate the Limit
 
-$$
-=\lim_{n\to\infty}
-\frac{5}{\sqrt{1+\frac{5}{n}}+1}
-$$
-
-**Step 6: Evaluate the limit.**
-
-As $n\to\infty$:
+As n approaches infinity:
 
 $$
 \frac{5}{n}\to0
@@ -118,10 +122,58 @@ $$
 =\frac{5}{2}
 $$
 
-### Final Answer
+The final result is:
 
 $$
 \boxed{\frac{5}{2}}
 $$
 
-The conjugate method eliminates the difference between two large terms and transforms the original expression into a simpler fraction.
+### Step 6. Explain Why Multiplication by the Conjugate Works
+
+Multiplication by the conjugate removes the square root difference in the numerator by using the difference of squares identity.
+
+The original expression contains two large quantities:
+
+$$
+\sqrt{n^2+5n}
+$$
+
+and:
+
+$$
+n
+$$
+
+Both approach infinity, so their difference has the indeterminate form infinity minus infinity.
+
+Multiplying by the conjugate transforms the difference into a difference of squares:
+
+$$
+(\sqrt{n^2+5n}-n)(\sqrt{n^2+5n}+n)
+$$
+
+This simplifies to:
+
+$$
+n^2+5n-n^2=5n
+$$
+
+The two large squared terms cancel each other.
+
+As a result, the numerator becomes a much simpler expression, 5n, instead of a difference between two large quantities.
+
+After dividing by n, the expression becomes:
+
+$$
+\frac{5}{\sqrt{1+\frac{5}{n}}+1}
+$$
+
+Now the limit can be calculated directly because the indeterminate form has been removed.
+
+### Final Answer
+
+$$
+\boxed{\lim_{n\to\infty}\left(\sqrt{n^2+5n}-n\right)=\frac{5}{2}}
+$$
+
+The conjugate technique works because it converts a difference involving square roots into a difference of squares, allowing the large terms to cancel and making the limit easier to evaluate.
